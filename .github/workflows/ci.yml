@@ -18,3 +18,9 @@ jobs:
       - name: Dizer olá
         run: echo "Hello, world! Commit ${{ github.sha }}"
 
+      - name: Mostrar detalhes da execução
+        run: |
+          echo "Autor: ${{ github.actor }}"
+          echo "Branch: ${{ github.ref_name }}"
+          echo "Arquivos:"
+          ls -la
