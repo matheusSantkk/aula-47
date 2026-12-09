@@ -29,3 +29,10 @@ jobs:
       # Runs a single command using the runners shell
       - name: Dizer olá
         run: echo "Hello, world!, commit ${{ github.sha }}"
+
+      - name: Mostrar detalhes de execução
+        run: | 
+          echo "Autor: ${{github.actor}}"
+          echo "Branch: ${{github.ref_name}}"
+          echo "Arquivos na pasta:"
+          ls -la
